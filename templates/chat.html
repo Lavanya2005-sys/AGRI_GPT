@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div style="display:flex;align-items:center;gap:12px;">
+                <button class="hamburger" id="sidebarToggle" onclick="toggleSidebar()" style="display:flex;">
+                    <span></span><span></span><span></span>
+                </button>
+                <a href="/" class="logo">
+                    <div class="logo-icon">🌾</div>AgriGPT
+                </a>
+            </div>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a>
+                <a href="/chat" class="active" data-i18n="chat">AI Assistant</a>
+                <a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a>
+                <a href="/schemes" data-i18n="schemes">Schemes</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="btn-icon" onclick="toggleFarmerMode()" title="Farmer Mode"
+                    id="farmerModeBtn">👨‍🌾</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="chat-layout">
+            <!-- Left Sidebar -->
+            <aside class="chat-sidebar" id="chatSidebar">
+                <div class="sidebar-section">
+                    <h3 data-i18n="quick_topics">⚡ Quick Topics</h3>
+                    <button class="sidebar-btn" onclick="askCropAdvice()">🌱 <span data-i18n="crop_advice_help">Crop Advice</span></button>
+                    <button class="sidebar-btn" onclick="askMarketPrices()">📊 <span data-i18n="market_prices_help">Market Prices</span></button>
+                    <button class="sidebar-btn" onclick="askWeather()">🌤️ <span data-i18n="weather_help">Weather</span></button>
+                    <button class="sidebar-btn" onclick="askSoilHealth()">🏔️ <span data-i18n="soil">Soil Health</span></button>
+                    <button class="sidebar-btn" onclick="askGovtSchemes()">🏛️ <span data-i18n="govt_schemes_help">Govt Schemes</span></button>
+                    <button class="sidebar-btn" onclick="askCropInsurance()">🛡️ <span data-i18n="feature_insurance">Crop Insurance</span></button>
+                    <button class="sidebar-btn" onclick="askPestControl()">🐛 <span data-i18n="pest_control_help">Pest Control</span></button>
+                    <button class="sidebar-btn" onclick="askFertilizers()">💧 <span data-i18n="fertilizers_help">Fertilizers</span></button>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3 data-i18n="recent_questions">🕐 Recent Questions</h3>
+                    <div id="recentQuestions">
+                        <p style="color:var(--text-muted);font-size:0.85rem;padding:8px;" data-i18n="no_recent">No recent questions yet</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-section" style="margin-top:auto;">
+                    <button class="btn btn-secondary" style="width:100%;margin-bottom:8px;" onclick="runDemoMode()">▶️ <span data-i18n="demo_mode_btn">Demo Mode</span></button>
+                    <button class="btn btn-ghost" style="width:100%;" onclick="clearChat()">🗑️ <span data-i18n="clear_chat">Clear Chat</span></button>
+                </div>
+            </aside>
+
+            <!-- Chat Main Panel -->
+            <div class="chat-main">
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Welcome message will be generated dynamically by chat.js -->
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-area">
+                    <div class="chat-input-box">
+                        <input type="text" id="chatInput" data-i18n-placeholder="chat_placeholder" placeholder="Ask about crops, prices, weather, schemes..."
+                            onkeydown="if(event.key==='Enter' && !event.shiftKey){event.preventDefault();sendMessage();}">
+                        <button class="btn-voice" id="voiceBtn" onclick="startVoiceInput('chatInput')"
+                            title="Voice Input">🎤</button>
+                        <button class="btn-send" onclick="sendMessage()" title="Send">➤</button>
+                    </div>
+                    <div style="text-align:center;margin-top:8px;font-size:0.75rem;color:var(--text-muted);">
+                        <span data-i18n="data_from">Data from ICAR & Agmarknet</span> • <span data-i18n="press_enter">Press Enter to send</span>
+                        <span id="locationStatus" style="margin-left:10px;"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/main.js?v=8"></script>
+    <script src="/static/js/chat.js?v=8"></script>
+</body>
+
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AgriGPT - AI-powered multilingual agriculture assistant for Indian farmers. Get instant answers about crops, market prices, weather, soil health, government schemes, and more.">
+    <title>AgriGPT - AI Assistant for Indian Agriculture</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>
+                AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" class="active" data-i18n="home">Home</a>
+                <a href="/chat" data-i18n="chat">AI Assistant</a>
+                <a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a>
+                <a href="/crop-advisory" data-i18n="crop_advisory">Crop Advisory</a>
+                <a href="/schemes" data-i18n="schemes">Schemes</a>
+                <a href="/soil" data-i18n="soil">Soil Health</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" id="darkModeToggle" onclick="toggleDarkMode()" title="Toggle Dark Mode" data-i18n-title="dark_mode">🌙</button>
+                <button class="hamburger" id="hamburger" onclick="toggleNav()">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 data-i18n="hero_title">🌾 AI Assistant for Indian Agriculture</h1>
+            <p id="heroSubtitle" data-i18n="hero_subtitle">
+Ask anything about crops, weather, soil, market prices, insurance, and government schemes. Powered by ICAR & Agmarknet data.
+</p>
+
+                <div class="search-box" id="heroSearch">
+                   <input type="text" id="heroInput" data-i18n-placeholder="chat_placeholder" placeholder="Ask about crops, prices, weather, schemes..." onkeydown="if(event.key==='Enter')goToChat(this.value)">
+                    <button class="btn-voice" id="heroVoice" onclick="startVoiceInput('heroInput')" title="Voice Input">🎤</button>
+                    <button class="btn-send" onclick="goToChat(document.getElementById('heroInput').value)">➤</button>
+                </div>
+
+                <div class="demo-chips">
+                    <span class="chip" onclick="goToChat('What is the tomato price in Hyderabad?')" data-i18n="suggestion_tomato">🍅 Tomato price in Hyderabad</span>
+                    <span class="chip" onclick="goToChat('Best fertilizer for paddy')" data-i18n="suggestion_fertilizer">🌾 Best fertilizer for paddy</span>
+                    <span class="chip" onclick="goToChat('Rainfall forecast this week')" data-i18n="suggestion_rainfall">🌧️ Rainfall forecast</span>
+                    <span class="chip" onclick="goToChat('PM Fasal Bima Yojana details')" data-i18n="suggestion_fasal_bima">🏛️ Fasal Bima Yojana</span>
+                    <span class="chip" onclick="goToChat('Best crops for black soil')" data-i18n="suggestion_black_soil">🏔️ Crops for black soil</span>
+                </div>
+
+                <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+                    <a href="/chat" class="btn btn-primary" data-i18n="start_asking">🌱 Start Asking</a>
+                    <button class="btn btn-secondary" onclick="startDemo()" data-i18n="try_demo">▶️ Try Demo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Cards -->
+        <section class="container">
+            <div class="features-grid">
+                <a href="/chat?topic=crop" class="feature-card">
+                    <div class="feature-icon" style="background:#E8F5E9;color:#2E7D32;">🌱</div>
+                    <h3 data-i18n="feature_crops">Crop Best Practices</h3>
+                    <p data-i18n="feature_crops_desc">Expert advice on 20+ crops: planting, irrigation, fertilizers, and harvesting. Based on ICAR guidelines.</p>
+                </a>
+                <a href="/market" class="feature-card">
+                    <div class="feature-icon" style="background:#FFF3E0;color:#E65100;">📊</div>
+                    <h3 data-i18n="market">Market Prices</h3>
+                    <p data-i18n="feature_market_desc">Real-time mandi prices from Agmarknet. Track price trends across 21+ markets in India.</p>
+                </a>
+                <a href="/weather" class="feature-card">
+                    <div class="feature-icon" style="background:#E3F2FD;color:#1565C0;">🌤️</div>
+                    <h3 data-i18n="weather">Weather & Rainfall</h3>
+                    <p data-i18n="feature_weather_desc">7-day forecasts, rainfall data, and agriculture advisories for major farming regions.</p>
+                </a>
+                <a href="/soil" class="feature-card">
+                    <div class="feature-icon" style="background:#EFEBE9;color:#5D4037;">🏔️</div>
+                    <h3 data-i18n="soil">Soil Health</h3>
+                    <p data-i18n="feature_soil_desc">Soil type analysis, nutrient profiles, crop recommendations, and fertilizer guidance.</p>
+                </a>
+                <a href="/schemes" class="feature-card">
+                    <div class="feature-icon" style="background:#F3E5F5;color:#7B1FA2;">🏛️</div>
+                    <h3 data-i18n="feature_schemes">Government Schemes</h3>
+                    <p data-i18n="feature_schemes_desc">PM Kisan, Fasal Bima, Soil Health Card, KCC – eligibility, benefits, and how to apply.</p>
+                </a>
+                <a href="/chat?topic=insurance" class="feature-card">
+                    <div class="feature-icon" style="background:#FFF8E1;color:#F57F17;">🛡️</div>
+                    <h3 data-i18n="feature_insurance">Crop Insurance</h3>
+                    <p data-i18n="feature_insurance_desc">Crop insurance schemes, premium details, claim process, and coverage information.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="steps-section container">
+            <h2 data-i18n="how_it_works">How AgriGPT Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 data-i18n="step1">Ask a Question</h3>
+                    <p data-i18n="step1_subtitle">Type or speak your agriculture question in English, Hindi, Telugu, or Tamil</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 data-i18n="step2_title">AI Understands</h3>
+                    <p data-i18n="step2">Our NLP engine detects intent and extracts crop, location, and context</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 data-i18n="step3_title">Fetches Data</h3>
+                    <p data-i18n="step3">Pulls from ICAR, Agmarknet, weather services, and agriculture knowledge base</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3 data-i18n="step4_title">Get Insights</h3>
+                    <p data-i18n="step4">Receive actionable advice with source attribution and data tables</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Supported Languages -->
+        <section class="container" style="text-align:center;padding:40px 0;">
+            <h2 style="margin-bottom:20px;color:var(--primary-dark);" data-i18n="multilingual_title">🌐 Multilingual Support</h2>
+            <p style="color:var(--text-muted);margin-bottom:24px;" data-i18n="multilingual_subtitle">Ask questions in your preferred language</p>
+            <div class="demo-chips">
+                <span class="chip" style="font-size:1rem;padding:12px 24px;">🇬🇧 English</span>
+                <span class="chip" style="font-size:1rem;padding:12px 24px;">🇮🇳 हिन्दी</span>
+                <span class="chip" style="font-size:1rem;padding:12px 24px;">🇮🇳 తెలుగు</span>
+                <span class="chip" style="font-size:1rem;padding:12px 24px;">🇮🇳 தமிழ்</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>🌾 <span data-i18n="app_name">AgriGPT</span></h4>
+                <p style="font-size:0.85rem;margin-bottom:12px;" data-i18n="footer_desc">AI-powered assistant for Indian agriculture. Helping farmers make better decisions with reliable data.</p>
+            </div>
+            <div>
+                <h4 data-i18n="quick_links_title">Quick Links</h4>
+                <a href="/chat" data-i18n="chat">AI Assistant</a>
+                <a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a>
+                <a href="/schemes" data-i18n="feature_schemes">Government Schemes</a>
+            </div>
+            <div>
+                <h4 data-i18n="data_sources_title">Data Sources</h4>
+                <a href="http://agmarknet.gov.in" target="_blank">Agmarknet</a>
+                <a href="http://krishi.icar.gov.in" target="_blank">ICAR Krishi Portal</a>
+                <a href="https://pmkisan.gov.in" target="_blank">PM-KISAN</a>
+                <a href="https://pmfby.gov.in" target="_blank">PMFBY</a>
+            </div>
+            <div>
+                <h4 data-i18n="more">More</h4>
+                <a href="/about" data-i18n="about">About Us</a>
+                <a href="/contact" data-i18n="contact">Contact</a>
+                <a href="/crop-advisory" data-i18n="crop_advisory">Crop Advisory</a>
+                <a href="/soil" data-i18n="soil">Soil Health</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AgriGPT. Built for Indian Farmers. Data from ICAR & Agmarknet.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js?v=10"></script>
+    <script>
+        function goToChat(query) {
+            if (query && query.trim()) {
+                window.location.href = '/chat?q=' + encodeURIComponent(query.trim());
+            } else {
+                window.location.href = '/chat';
+            }
+        }
+        function startDemo() {
+            window.location.href = '/chat?demo=true';
+        }
+    </script>
+</body>
+</html>

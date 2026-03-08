@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/about" class="active" data-i18n="about">About</a>
+            </nav>
+            <div class="header-controls">
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container" style="max-width:800px;padding-top:40px;padding-bottom:60px;">
+            <div class="page-header">
+                <h1 data-i18n="about_us">About AgriGPT</h1>
+            </div>
+            <div class="info-card" style="margin-bottom:24px;">
+                <h3>🌾 <span data-i18n="our_mission">Our Mission</span></h3>
+                <p data-i18n="about_desc">AgriGPT is an AI-powered multilingual agriculture assistant built to help Indian farmers, students, and agriculture professionals access reliable agricultural information instantly. We bridge the gap between scattered agriculture data and the farmers who need it most.</p>
+            </div>
+            <div class="cards-grid" style="grid-template-columns:1fr 1fr;">
+                <div class="info-card">
+                    <h3>🎯 <span data-i18n="what_we_do">What We Do</span></h3>
+                    <p data-i18n="what_we_do_desc">• Crop best practices from ICAR<br>• Real-time market prices from Agmarknet<br>• Weather & rainfall forecasts<br>• Soil health analysis<br>• Government scheme guidance<br>• Pest & disease management<br>• Multilingual support (EN, HI, TE)</p>
+                </div>
+                <div class="info-card">
+                    <h3>📊 <span data-i18n="sources">Our Data Sources</span></h3>
+                    <p data-i18n="sources_desc">• <strong>ICAR</strong> - Indian Council of Agricultural Research<br>• <strong>Agmarknet</strong> - Directorate of Marketing & Inspection<br>• <strong>IMD</strong> - India Meteorological Department<br>• <strong>GOI</strong> - Government scheme databases<br>• <strong>OpenAI</strong> - Enhanced AI responses</p>
+                </div>
+            </div>
+            <div class="info-card" style="margin-top:24px;">
+                <h3>🛠️ <span data-i18n="technology_stack">Technology Stack</span></h3>
+                <p data-i18n="tech_stack_desc"><strong>Backend:</strong> Python http.server • NLP Engine with Intent Classification & Entity Extraction<br><strong>Frontend:</strong> HTML5 • CSS3 • JavaScript • Chart.js<br><strong>AI:</strong> Keyword NLP + OpenAI GPT (Hybrid Mode)<br><strong>Data:</strong> 20+ crops • 12+ schemes • 7 soil types • 21+ markets • 12 pest/disease entries</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_about">© 2026 AgriGPT. Built for Indian Farmers.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+</body>
+
+</html>

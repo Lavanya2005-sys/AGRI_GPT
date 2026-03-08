@@ -1,0 +1,297 @@
+{
+    "schemes": [
+        {
+            "id": 1,
+            "name": "PM-KISAN",
+            "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+            "name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+            "name_te": "ప్రధానమంత్రి కిసాన్ సమ్మాన్ నిధి",
+            "description": "Direct income support of ₹6,000 per year to all farmer families across India, paid in 3 equal installments of ₹2,000 every 4 months.",
+            "eligibility": [
+                "All landholding farmer families",
+                "Valid Aadhaar card required",
+                "Bank account linked with Aadhaar",
+                "Not applicable for institutional landholders"
+            ],
+            "benefits": [
+                "₹6,000 per year in 3 installments",
+                "Direct bank transfer",
+                "No intermediaries",
+                "Covers all operational farming families"
+            ],
+            "how_to_apply": "Visit pmkisan.gov.in or nearest Common Service Centre (CSC)",
+            "website": "https://pmkisan.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2019,
+            "category": "Income Support"
+        },
+        {
+            "id": 2,
+            "name": "PM Fasal Bima Yojana",
+            "full_name": "Pradhan Mantri Fasal Bima Yojana",
+            "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+            "name_te": "ప్రధానమంత్రి ఫసల్ బీమా యోజన",
+            "description": "Comprehensive crop insurance scheme providing financial support to farmers in case of crop failure due to natural calamities, pests & diseases.",
+            "eligibility": [
+                "All farmers growing notified crops",
+                "Both loanee and non-loanee farmers",
+                "Sharecroppers and tenant farmers eligible",
+                "Voluntary for non-loanee farmers since Kharif 2020"
+            ],
+            "benefits": [
+                "Premium: 2% for Kharif, 1.5% for Rabi, 5% for horticulture crops",
+                "Full sum insured coverage",
+                "Use of satellite and drone technology for quick claim settlement",
+                "Claims settled within 2 months of harvest"
+            ],
+            "how_to_apply": "Through bank (for loanee farmers) or CSC, insurance company agents",
+            "website": "https://pmfby.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2016,
+            "category": "Crop Insurance"
+        },
+        {
+            "id": 3,
+            "name": "Soil Health Card Scheme",
+            "full_name": "Soil Health Card Scheme",
+            "name_hi": "मृदा स्वास्थ्य कार्ड योजना",
+            "name_te": "మృత్తిక ఆరోగ్య కార్డ్ పథకం",
+            "description": "Provides soil health cards to farmers with crop-wise recommendations for nutrients and fertilizers to improve soil health and productivity.",
+            "eligibility": [
+                "All farmers across India",
+                "No income limit",
+                "Applicable to all types of agricultural land"
+            ],
+            "benefits": [
+                "Free soil testing",
+                "Nutrient status report",
+                "Crop-wise fertilizer recommendations",
+                "Improves soil health",
+                "Reduces input costs"
+            ],
+            "how_to_apply": "Visit nearest Soil Testing Laboratory or Agriculture Department office",
+            "website": "https://soilhealth.dac.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2015,
+            "category": "Soil Health"
+        },
+        {
+            "id": 4,
+            "name": "Kisan Credit Card",
+            "full_name": "Kisan Credit Card Scheme",
+            "name_hi": "किसान क्रेडिट कार्ड",
+            "name_te": "కిసాన్ క్రెడిట్ కార్డ్",
+            "description": "Provides farmers with affordable short-term credit for crop production, post-harvest expenses, and maintenance of farm assets at 4% interest rate.",
+            "eligibility": [
+                "All farmers including small and marginal",
+                "Sharecroppers, oral lessees, tenant farmers",
+                "Self-help groups or joint liability groups of farmers",
+                "Fishermen and animal husbandry farmers also eligible"
+            ],
+            "benefits": [
+                "Crop loan at 4% interest rate",
+                "Interest subvention of 3%",
+                "Additional 3% for prompt repayment (effective 4% rate)",
+                "Flexible withdrawal",
+                "Coverage up to ₹3 lakh",
+                "Personal accident insurance"
+            ],
+            "how_to_apply": "Apply at any commercial bank, cooperative bank, or Regional Rural Bank",
+            "website": "https://www.nabard.org",
+            "ministry": "Ministry of Finance",
+            "launch_year": 1998,
+            "category": "Credit"
+        },
+        {
+            "id": 5,
+            "name": "PM Krishi Sinchai Yojana",
+            "full_name": "Pradhan Mantri Krishi Sinchai Yojana",
+            "name_hi": "प्रधानमंत्री कृषि सिंचाई योजना",
+            "name_te": "ప్రధానమంత్రి కృషి సించాయి యోజన",
+            "description": "Ensuring access to protective irrigation to all agricultural farms with the motto 'Har Khet Ko Paani' and 'More Crop Per Drop'.",
+            "eligibility": [
+                "All farmers",
+                "Priority to drought-prone and water-scarce areas",
+                "Both individual and community irrigation projects"
+            ],
+            "benefits": [
+                "Subsidy for micro-irrigation (drip/sprinkler)",
+                "55% subsidy for small/marginal farmers",
+                "45% subsidy for other farmers",
+                "Water harvesting and management support"
+            ],
+            "how_to_apply": "Apply through State Agriculture Department or district agriculture office",
+            "website": "https://pmksy.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2015,
+            "category": "Irrigation"
+        },
+        {
+            "id": 6,
+            "name": "e-NAM",
+            "full_name": "National Agriculture Market",
+            "name_hi": "राष्ट्रीय कृषि बाजार",
+            "name_te": "జాతీయ వ్యవసాయ మార్కెట్",
+            "description": "Pan-India electronic trading portal linking existing APMC mandis to create a unified national market for agricultural commodities.",
+            "eligibility": [
+                "All farmers",
+                "Traders",
+                "Commission agents",
+                "Processors"
+            ],
+            "benefits": [
+                "Transparent price discovery",
+                "Better price realization for farmers",
+                "Online payment facility",
+                "Reduced intermediaries",
+                "Real-time market information"
+            ],
+            "how_to_apply": "Register at enam.gov.in or nearest e-NAM enabled mandi",
+            "website": "https://enam.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2016,
+            "category": "Marketing"
+        },
+        {
+            "id": 7,
+            "name": "Paramparagat Krishi Vikas Yojana",
+            "full_name": "Paramparagat Krishi Vikas Yojana",
+            "name_hi": "परम्परागत कृषि विकास योजना",
+            "name_te": "పరంపరాగత్ కృషి వికాస్ యోజన",
+            "description": "Promotes organic farming through cluster approach, covering 50 or more farmers per cluster for sustainable agriculture.",
+            "eligibility": [
+                "Groups of 50+ farmers forming a cluster",
+                "Minimum 20 hectares per cluster",
+                "Priority to tribal and rainfed areas"
+            ],
+            "benefits": [
+                "₹50,000 per hectare for 3 years",
+                "Organic certification support",
+                "Training and capacity building",
+                "Marketing assistance for organic produce"
+            ],
+            "how_to_apply": "Apply through State Agriculture Department",
+            "website": "https://pgsindia-ncof.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2015,
+            "category": "Organic Farming"
+        },
+        {
+            "id": 8,
+            "name": "Agriculture Infrastructure Fund",
+            "full_name": "Agriculture Infrastructure Fund",
+            "name_hi": "कृषि अवसंरचना कोष",
+            "name_te": "వ్యవసాయ మౌలిక సదుపాయ నిధి",
+            "description": "₹1 lakh crore financing facility for creation of post-harvest management infrastructure and community farming assets.",
+            "eligibility": [
+                "FPOs, PACS, Agri-entrepreneurs",
+                "State agencies, APMCs",
+                "Startups"
+            ],
+            "benefits": [
+                "3% interest subvention on loans up to ₹2 crore",
+                "Credit guarantee through CGTMSE",
+                "Supports cold storage, warehousing, processing"
+            ],
+            "how_to_apply": "Apply online at agriinfra.dac.gov.in",
+            "website": "https://agriinfra.dac.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2020,
+            "category": "Infrastructure"
+        },
+        {
+            "id": 9,
+            "name": "RKVY-RAFTAAR",
+            "full_name": "Rashtriya Krishi Vikas Yojana",
+            "name_hi": "राष्ट्रीय कृषि विकास योजना",
+            "name_te": "రాష్ట్రీయ కృషి వికాస్ యోజన",
+            "description": "Provides states with autonomy to draw up plans for agricultural development. Supports agri-preneurship and innovation.",
+            "eligibility": [
+                "State governments",
+                "Agri-startups and innovators",
+                "FPOs and cooperatives"
+            ],
+            "benefits": [
+                "Flexible funding",
+                "Innovation grants up to ₹25 lakh",
+                "Incubation support",
+                "Focus on pre/post harvest infrastructure"
+            ],
+            "how_to_apply": "Through State Agriculture Department or Agri Business Incubators",
+            "website": "https://rkvy.nic.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2007,
+            "category": "Development"
+        },
+        {
+            "id": 10,
+            "name": "Sub-Mission on Agricultural Mechanization",
+            "full_name": "SMAM",
+            "name_hi": "कृषि मशीनीकरण उप-मिशन",
+            "name_te": "వ్యవసాయ యంత్రీకరణ ఉప మిషన్",
+            "description": "Promotes farm mechanization by providing subsidies on purchase of agricultural machinery and equipment.",
+            "eligibility": [
+                "All farmers",
+                "Priority to SC/ST and small/marginal farmers",
+                "Groups and cooperatives"
+            ],
+            "benefits": [
+                "40-50% subsidy on farm machinery",
+                "Custom Hiring Centres support",
+                "Farm Machinery Banks at village level",
+                "Training on new implements"
+            ],
+            "how_to_apply": "Apply on agrimachinery.nic.in or through district agriculture office",
+            "website": "https://agrimachinery.nic.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2014,
+            "category": "Mechanization"
+        },
+        {
+            "id": 11,
+            "name": "National Horticulture Mission",
+            "full_name": "Mission for Integrated Development of Horticulture",
+            "name_hi": "राष्ट्रीय बागवानी मिशन",
+            "name_te": "జాతీయ ఉద్యానవన మిషన్",
+            "description": "Promotes holistic growth of horticulture sector through area expansion, production increase, and post-harvest management.",
+            "eligibility": [
+                "Horticulture farmers",
+                "Available in all states except NE and Himalayan states (covered under HMNEH)"
+            ],
+            "benefits": [
+                "Subsidies for new plantations",
+                "Protected cultivation support",
+                "Post-harvest infrastructure",
+                "Marketing support"
+            ],
+            "how_to_apply": "Through State Horticulture Department",
+            "website": "https://midh.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2014,
+            "category": "Horticulture"
+        },
+        {
+            "id": 12,
+            "name": "National Food Security Mission",
+            "full_name": "National Food Security Mission",
+            "name_hi": "राष्ट्रीय खाद्य सुरक्षा मिशन",
+            "name_te": "జాతీయ ఆహార భద్రతా మిషన్",
+            "description": "Aims to increase production of rice, wheat, pulses, and coarse cereals through area expansion and productivity enhancement.",
+            "eligibility": [
+                "Farmers in identified districts",
+                "Focus on rice, wheat, pulses, coarse cereals"
+            ],
+            "benefits": [
+                "Subsidized seeds and inputs",
+                "Demonstration of improved technologies",
+                "Farm machinery support",
+                "Training programs"
+            ],
+            "how_to_apply": "Through State Agriculture Department or district office",
+            "website": "https://nfsm.gov.in",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "launch_year": 2007,
+            "category": "Production"
+        }
+    ]
+}

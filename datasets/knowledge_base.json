@@ -1,0 +1,166 @@
+{
+    "qa_pairs": [
+        {
+            "question": "What is the best fertilizer for rice?",
+            "answer": "🧪 **Fertilizer for Rice (per hectare):**\n\n• Nitrogen: 120 kg/ha (apply in 3 splits)\n• Phosphorus: 60 kg/ha (full at basal)\n• Potassium: 40 kg/ha (half basal + half at panicle)\n\n**Schedule:**\n1. Basal: 1/3 Urea + Full DAP + 1/2 MOP\n2. Tillering (21 DAT): 1/3 Urea\n3. Panicle Initiation (45 DAT): 1/3 Urea + 1/2 MOP\n\n💡 Also apply Zinc Sulphate 25 kg/ha as basal in zinc-deficient soils.",
+            "sources": [
+                "ICAR Rice Research Institute"
+            ],
+            "category": "fertilizer"
+        },
+        {
+            "question": "How to control stem borer in rice?",
+            "answer": "🐛 **Stem Borer Management in Rice:**\n\n**Identification:**\n• Dead hearts in vegetative stage\n• White ears in reproductive stage\n• Bore holes in stems\n\n**Prevention:**\n• Remove stubbles after harvest\n• Install light traps (1/ha)\n• Release Trichogramma parasitoids (1 lakh/ha)\n\n**Chemical Control:**\n• Cartap Hydrochloride 4G @25kg/ha\n• Chlorantraniliprole 18.5SC @0.3ml/l\n• Carbofuran 3G @25kg/ha in whorl",
+            "sources": [
+                "ICAR Pest Management"
+            ],
+            "category": "pest_control"
+        },
+        {
+            "question": "What is PM Kisan scheme?",
+            "answer": "🏛️ **PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)**\n\n₹6,000 per year direct income support to all farmer families.\n\n**Key Details:**\n• ₹2,000 every 4 months (3 installments)\n• Direct bank transfer\n• All landholding families eligible\n• Aadhaar-linked bank account needed\n\n**How to Apply:**\nVisit pmkisan.gov.in or nearest CSC\n\n**Documents:** Aadhaar, Bank PassBook, Land Records",
+            "sources": [
+                "Government of India"
+            ],
+            "category": "scheme"
+        },
+        {
+            "question": "Best crops for black soil",
+            "answer": "🏔️ **Best Crops for Black Soil (Regur/Cotton Soil):**\n\nBlack soil is rich in calcium, potassium, and magnesium with excellent moisture retention.\n\n**Top Crops:**\n• 🌿 Cotton (most suitable)\n• 🫘 Soybean\n• 🌾 Sorghum (Jowar)\n• 🌾 Wheat\n• 🫘 Chickpea (Chana)\n• 🌻 Sunflower\n• 🫘 Pigeon Pea (Tur/Arhar)\n\n**Tips:**\n• Self-ploughing nature\n• Avoid waterlogging\n• Apply nitrogen and phosphorus adequately",
+            "sources": [
+                "ICAR Soil Science"
+            ],
+            "category": "soil"
+        },
+        {
+            "question": "How to grow tomato?",
+            "answer": "🍅 **Tomato Cultivation Guide:**\n\n**Season:** Rabi or Year-round (protected)\n**Duration:** 60-90 days to first harvest\n**Climate:** Warm, 20-30°C\n\n**Steps:**\n1. Raise seedlings in pro-trays (25-30 days)\n2. Transplant at 60x45 cm spacing\n3. Apply basal DAP + 1/2 MOP\n4. Stake plants for support\n5. Drip irrigation every 3-4 days\n6. Top dress urea at 30 and 60 DAT\n7. Harvest at breaker stage\n\n**Yield:** 25-40 tonnes/ha\n**Major Pests:** Fruit Borer, Whitefly, Leaf Miner",
+            "sources": [
+                "ICAR Vegetable Research"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "What is wheat price?",
+            "answer": "📊 **Current Wheat Prices (Major Markets):**\n\n| Market | State | Modal Price |\n|--------|-------|------------|\n| Ludhiana | Punjab | ₹2,300/qtl |\n| Karnal | Haryana | ₹2,300/qtl |\n| Agra | UP | ₹2,200/qtl |\n| Indore | MP | ₹2,200/qtl |\n| Lucknow | UP | ₹2,100/qtl |\n| Jaipur | Rajasthan | ₹2,150/qtl |\n| Patna | Bihar | ₹2,050/qtl |\n\nMSP for Wheat: ₹2,275/qtl (2025-26)\n\n*Source: Agmarknet*",
+            "sources": [
+                "Agmarknet"
+            ],
+            "category": "market_price"
+        },
+        {
+            "question": "Rainfall forecast",
+            "answer": "🌧️ **Rainfall & Weather Information:**\n\nFor accurate rainfall forecasts, please specify your location.\n\nExample: 'Rainfall forecast for Hyderabad' or 'Weather in Bangalore'\n\nI provide:\n• Today's rainfall data\n• 7-day forecast\n• Monthly precipitation\n• Temperature & humidity\n• Agriculture advisories",
+            "sources": [
+                "India Meteorological Department"
+            ],
+            "category": "weather"
+        },
+        {
+            "question": "How to control brown plant hopper?",
+            "answer": "🐛 **Brown Plant Hopper (BPH) Control:**\n\n**Symptoms:**\n• Hopper burn (circular browning)\n• Yellowing patches in field\n• Honeydew on plants\n\n**Prevention:**\n• Avoid excess nitrogen\n• Alternate wetting & drying irrigation\n• Use resistant varieties (Samba Mahsuri)\n• Avoid broad-spectrum insecticides early\n\n**Treatment:**\n• Imidacloprid 17.8 SL @0.5ml/l\n• Thiamethoxam 25 WG @0.2g/l\n• Drain water before spraying\n• Spray in the evening",
+            "sources": [
+                "ICAR Rice Research"
+            ],
+            "category": "pest_control"
+        },
+        {
+            "question": "Explain drip irrigation benefits",
+            "answer": "💧 **Drip Irrigation Benefits:**\n\n**Water Saving:** 30-60% compared to flood irrigation\n**Yield Increase:** 20-40% higher yields\n**Fertilizer Efficiency:** 30% less fertilizer through fertigation\n\n**Subsidy Available:**\n• Small/marginal farmers: 55% subsidy\n• Other farmers: 45% subsidy\n• Under PM Krishi Sinchai Yojana (PMKSY)\n\n**Best For:** Tomato, Banana, Sugarcane, Vegetables, Fruit orchards\n\n**Apply:** State Agriculture/Horticulture Department",
+            "sources": [
+                "PMKSY",
+                "ICAR"
+            ],
+            "category": "irrigation"
+        },
+        {
+            "question": "What is organic farming?",
+            "answer": "🌿 **Organic Farming Guide:**\n\nOrganic farming avoids synthetic chemicals, using natural inputs and biological methods.\n\n**Key Practices:**\n• Composting & vermicompost\n• Green manuring (Dhaincha, Sunhemp)\n• Bio-fertilizers (Rhizobium, PSB, Azotobacter)\n• Neem-based pest management\n• Crop rotation & intercropping\n\n**Government Support:**\n• Paramparagat Krishi Vikas Yojana\n• ₹50,000/ha for 3 years\n• Organic certification support\n• Marketing assistance\n\n**Certification:** Apply through PGS-India (pgsindia-ncof.gov.in)",
+            "sources": [
+                "ICAR",
+                "Government of India"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "Potato disease control",
+            "answer": "🥔 **Potato Disease Management:**\n\n**Late Blight (Most Serious):**\n• Symptoms: Water-soaked lesions, white growth\n• Spray: Mancozeb 75WP @2.5g/l\n• Or: Cymoxanil+Mancozeb @3g/l\n\n**Early Blight:**\n• Symptoms: Brown target-board lesions\n• Spray: Mancozeb or Azoxystrobin\n\n**Bacterial Wilt:**\n• No chemical cure\n• Use certified disease-free seed\n• Crop rotation 3-4 years\n\n**Prevention:**\n• Use certified seed tubers\n• Treat with Mancozeb before planting\n• Avoid waterlogging",
+            "sources": [
+                "ICAR CPRI Shimla"
+            ],
+            "category": "pest_control"
+        },
+        {
+            "question": "Cotton farming tips",
+            "answer": "🌿 **Cotton Farming Best Practices:**\n\n**Season:** Kharif (June-July sowing)\n**Duration:** 150-180 days\n**Soil:** Black, Alluvial, Red\n\n**Key Tips:**\n1. Use Bt cotton hybrids for bollworm resistance\n2. Plant 20% refuge (non-Bt) crop\n3. Maintain 11,000-13,000 plants/ha\n4. Apply neem oil for sucking pests\n5. Use pheromone traps (5/acre)\n\n**Fertilizer:** N-120, P-60, K-60 kg/ha\n**Yield:** 2-3 tonnes/ha (seed cotton)\n\n**Major Markets:** Gujarat, Maharashtra, Telangana",
+            "sources": [
+                "ICAR CICR Nagpur"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "Soil health card benefits",
+            "answer": "🏛️ **Soil Health Card Scheme:**\n\nFree soil testing and nutrient recommendations for all farmers.\n\n**Benefits:**\n• Free soil analysis for 12 parameters\n• Crop-wise fertilizer recommendations\n• Improves soil health over time\n• Reduces unnecessary input costs\n• Issued every 2 years\n\n**Parameters Tested:**\nN, P, K, Organic Carbon, pH, EC, S, Zn, Fe, Cu, Mn, B\n\n**How to Get:**\nVisit nearest Soil Testing Lab or Agriculture Dept.\nPortal: soilhealth.dac.gov.in",
+            "sources": [
+                "Government of India"
+            ],
+            "category": "scheme"
+        },
+        {
+            "question": "Sugarcane cultivation guide",
+            "answer": "🌿 **Sugarcane Cultivation:**\n\n**Season:** Plant Oct-March\n**Duration:** 12-18 months\n**Soil:** Alluvial, Loamy\n\n**Steps:**\n1. Select 3-budded setts from disease-free crop\n2. Treat with Carbendazim before planting\n3. Plant in 90-120 cm rows\n4. Apply FYM 25 tonnes/ha\n5. First irrigation immediately after planting\n6. Earthing up at 90-120 days\n7. Detrash at 150 and 210 days\n\n**Fertilizer:** N-250-300, P-80, K-80 kg/ha\n**Yield:** 80-120 tonnes/ha\n**Irrigation:** Every 7-10 days in summer",
+            "sources": [
+                "ICAR Sugarcane Breeding Institute"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "Fall army worm control",
+            "answer": "🐛 **Fall Army Worm (FAW) Management:**\n\n**Severity:** Very High ⚠️\n**Crops Affected:** Maize, Sorghum, Rice\n\n**Identification:**\n• Inverted Y shape on head\n• Window-pane leaf damage\n• Frass in whorl\n\n**Prevention:**\n• Early sowing\n• Intercrop with pulses\n• Pheromone traps (5/acre)\n\n**Treatment:**\n1. Spray Spinetoram 11.7SC @0.5ml/l\n2. Or Emamectin Benzoate 5SG @0.4g/l\n3. Poison bait: Rice bran + Jaggery + Thiodicarb\n4. Release Trichogramma cards",
+            "sources": [
+                "ICAR Maize Research"
+            ],
+            "category": "pest_control"
+        },
+        {
+            "question": "Onion storage tips",
+            "answer": "🧅 **Onion Storage Best Practices:**\n\n**Pre-Harvest:**\n• Stop irrigation 10-15 days before harvest\n• Harvest when 50% tops fall\n\n**Curing:**\n• Field cure for 3-5 days\n• Shade cure for 7-10 days\n• Neck should be fully dry\n\n**Storage:**\n• Use well-ventilated structures\n• Bottom-ventilated storage bins\n• Temperature: 25-30°C\n• Humidity: 65-70%\n• Stack height: Max 3-4 layers\n\n**Losses can be reduced from 30-40% to 8-10% with proper storage!**",
+            "sources": [
+                "ICAR DOGR Pune"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "What government schemes are available for farmers?",
+            "answer": "🏛️ **Major Government Schemes for Farmers:**\n\n1. **PM-KISAN** - ₹6,000/year income support\n2. **PM Fasal Bima Yojana** - Crop insurance at low premium\n3. **Soil Health Card** - Free soil testing\n4. **Kisan Credit Card** - Loans at 4% interest\n5. **PM Krishi Sinchai Yojana** - Irrigation subsidy\n6. **e-NAM** - Online crop trading\n7. **Paramparagat Krishi Vikas** - Organic farming support\n8. **Agriculture Infrastructure Fund** - Post-harvest infra\n9. **RKVY-RAFTAAR** - Agri innovation grants\n10. **SMAM** - Farm machinery subsidy\n\nAsk about any specific scheme for full details!",
+            "sources": [
+                "Government of India"
+            ],
+            "category": "scheme"
+        },
+        {
+            "question": "How to grow wheat?",
+            "answer": "🌾 **Wheat Cultivation Guide:**\n\n**Season:** Rabi (Nov-March)\n**Duration:** 110-130 days\n**Climate:** Cool, 10-25°C\n\n**Steps:**\n1. Sow Nov 1-25 for best yield\n2. Use HD-2967 or PBW-550 varieties\n3. Seed rate: 100 kg/ha (timely)\n4. Row spacing: 20-22.5 cm\n5. Apply Pendimethalin pre-emergence\n6. 4-6 irrigations at critical stages\n7. Harvest at 12-14% grain moisture\n\n**Fertilizer:** N-150, P-60, K-40 kg/ha\n**Yield:** 4-6 tonnes/ha\n**MSP:** ₹2,275/qtl (2025-26)",
+            "sources": [
+                "ICAR Wheat Research"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "Banana cultivation tips",
+            "answer": "🍌 **Banana Cultivation Guide:**\n\n**Variety:** Grand Naine (most popular)\n**Duration:** 11-14 months\n**Soil:** Rich, well-drained loamy\n\n**Steps:**\n1. Use tissue culture plantlets\n2. Pit size: 45x45x45 cm\n3. Spacing: 1.8x1.8 m\n4. Apply FYM 10 kg/plant\n5. Drip irrigation recommended\n6. Prop plants during bunch development\n7. Desucker regularly (keep 1-2)\n\n**Fertilizer/plant:** N-200g, P-60g, K-300g\n**Yield:** 50-70 tonnes/ha\n**Major Disease:** Panama Wilt - use Cavendish varieties",
+            "sources": [
+                "ICAR NRC Banana"
+            ],
+            "category": "crop_advice"
+        },
+        {
+            "question": "What is crop rotation and its benefits?",
+            "answer": "🔄 **Crop Rotation Benefits:**\n\nCrop rotation means growing different crops in sequence on the same field.\n\n**Benefits:**\n• Breaks pest/disease cycles\n• Improves soil fertility\n• Better nutrient utilization\n• Reduces weed pressure\n• Higher overall productivity\n\n**Recommended Rotations:**\n1. Rice → Wheat → Green Manure\n2. Cotton → Wheat → Moong\n3. Maize → Chickpea → Fodder\n4. Soybean → Wheat → Moong\n5. Sugarcane → Wheat → Rice\n\n**Key Rule:** Follow cereal with legume for natural N fixation.",
+            "sources": [
+                "ICAR Agronomy"
+            ],
+            "category": "crop_advice"
+        }
+    ]
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/contact" class="active" data-i18n="contact">Contact</a>
+            </nav>
+            <div class="header-controls">
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container" style="max-width:700px;padding-top:40px;padding-bottom:60px;">
+            <div class="page-header">
+                <h1>📧 <span data-i18n="contact">Contact Us</span></h1>
+                <p data-i18n="contact_subtitle">Have questions or feedback? We'd love to hear from you!</p>
+            </div>
+            <div class="info-card">
+                <form id="contactForm" onsubmit="submitContact(event)">
+                    <div class="form-group">
+                        <label for="name" data-i18n="full_name">Full Name</label>
+                        <input type="text" id="name" required data-i18n-placeholder="full_name" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="email_address">Email Address</label>
+                        <input type="email" id="email" required data-i18n-placeholder="email_address" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" data-i18n="subject">Subject</label>
+                        <select id="subject">
+                            <option value="General" data-i18n="general_inquiry">General Inquiry</option>
+                            <option value="Bug" data-i18n="report_bug">Report a Bug</option>
+                            <option value="Feature" data-i18n="feature_request">Feature Request</option>
+                            <option value="Data" data-i18n="data_correction">Data Correction</option>
+                            <option value="Partnership" data-i18n="partnership">Partnership</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="message">Message</label>
+                        <textarea id="message" required data-i18n-placeholder="message" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">📨 <span data-i18n="send_message">Send Message</span></button>
+                </form>
+                <div id="contactStatus" style="display:none;margin-top:16px;padding:12px;border-radius:8px;"></div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 AgriGPT. Built for Indian Farmers.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+    <script>
+        async function submitContact(e) {
+            e.preventDefault();
+            const status = document.getElementById('contactStatus');
+            try {
+                const res = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: document.getElementById('name').value,
+                        email: document.getElementById('email').value,
+                        subject: document.getElementById('subject').value,
+                        message: document.getElementById('message').value
+                    })
+                });
+                const data = await res.json();
+                status.style.display = 'block';
+                status.style.background = data.success ? '#E8F5E9' : '#FFEBEE';
+                status.style.color = data.success ? '#2E7D32' : '#C62828';
+                status.textContent = data.success ? '✅ ' + (getTranslation('message_sent') || data.message) : '❌ ' + (getTranslation('error_occurred') || data.error);
+                if (data.success) document.getElementById('contactForm').reset();
+            } catch (err) {
+                status.style.display = 'block';
+                status.style.background = '#FFEBEE';
+                status.style.color = '#C62828';
+                status.textContent = '❌ ' + (getTranslation('network_error') || 'Network error. Please try again.');
+            }
+        }
+    </script>
+</body>
+
+</html>

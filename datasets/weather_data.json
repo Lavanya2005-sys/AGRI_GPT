@@ -1,0 +1,258 @@
+{
+    "regions": [
+        {
+            "state": "Andhra Pradesh",
+            "district": "Hyderabad",
+            "temp_min": 18,
+            "temp_max": 38,
+            "humidity": 55,
+            "rainfall_today": 0,
+            "rainfall_weekly": 12,
+            "rainfall_monthly": 45,
+            "forecast": [
+                "Partly cloudy, 34°C",
+                "Clear sky, 36°C",
+                "Thunderstorms, 32°C",
+                "Light rain, 30°C",
+                "Cloudy, 33°C",
+                "Clear, 35°C",
+                "Hot, 37°C"
+            ],
+            "season": "Summer",
+            "advisory": "Hot conditions expected. Irrigate crops in morning/evening hours."
+        },
+        {
+            "state": "Telangana",
+            "district": "Warangal",
+            "temp_min": 20,
+            "temp_max": 36,
+            "humidity": 60,
+            "rainfall_today": 2,
+            "rainfall_weekly": 18,
+            "rainfall_monthly": 55,
+            "forecast": [
+                "Light rain, 32°C",
+                "Partly cloudy, 34°C",
+                "Thunderstorms, 30°C",
+                "Moderate rain, 28°C",
+                "Cloudy, 31°C",
+                "Clear, 34°C",
+                "Hot, 36°C"
+            ],
+            "season": "Summer",
+            "advisory": "Intermittent rainfall expected. Good time for transplanting operations."
+        },
+        {
+            "state": "Karnataka",
+            "district": "Bangalore",
+            "temp_min": 16,
+            "temp_max": 32,
+            "humidity": 50,
+            "rainfall_today": 0,
+            "rainfall_weekly": 8,
+            "rainfall_monthly": 30,
+            "forecast": [
+                "Pleasant, 28°C",
+                "Clear, 30°C",
+                "Partly cloudy, 29°C",
+                "Light rain, 27°C",
+                "Clear, 31°C",
+                "Pleasant, 28°C",
+                "Clear, 30°C"
+            ],
+            "season": "Summer",
+            "advisory": "Pleasant weather. Suitable for most agricultural operations."
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Pune",
+            "temp_min": 14,
+            "temp_max": 35,
+            "humidity": 40,
+            "rainfall_today": 0,
+            "rainfall_weekly": 5,
+            "rainfall_monthly": 15,
+            "forecast": [
+                "Hot, 35°C",
+                "Clear, 34°C",
+                "Partly cloudy, 33°C",
+                "Clear, 35°C",
+                "Hot, 36°C",
+                "Clear, 34°C",
+                "Partly cloudy, 33°C"
+            ],
+            "season": "Summer",
+            "advisory": "Dry conditions. Ensure proper irrigation for standing crops."
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Lucknow",
+            "temp_min": 12,
+            "temp_max": 33,
+            "humidity": 45,
+            "rainfall_today": 0,
+            "rainfall_weekly": 3,
+            "rainfall_monthly": 10,
+            "forecast": [
+                "Hot, 33°C",
+                "Clear, 32°C",
+                "Hazy, 34°C",
+                "Hot, 35°C",
+                "Clear, 33°C",
+                "Warm, 31°C",
+                "Clear, 32°C"
+            ],
+            "season": "Summer",
+            "advisory": "Wheat harvesting underway. Avoid field burning of stubble."
+        },
+        {
+            "state": "Punjab",
+            "district": "Ludhiana",
+            "temp_min": 10,
+            "temp_max": 30,
+            "humidity": 50,
+            "rainfall_today": 0,
+            "rainfall_weekly": 5,
+            "rainfall_monthly": 20,
+            "forecast": [
+                "Warm, 30°C",
+                "Clear, 29°C",
+                "Partly cloudy, 28°C",
+                "Light rain, 25°C",
+                "Clear, 29°C",
+                "Warm, 30°C",
+                "Clear, 28°C"
+            ],
+            "season": "Spring",
+            "advisory": "Good weather for wheat harvest. Prepare fields for Kharif season."
+        },
+        {
+            "state": "Gujarat",
+            "district": "Ahmedabad",
+            "temp_min": 18,
+            "temp_max": 40,
+            "humidity": 30,
+            "rainfall_today": 0,
+            "rainfall_weekly": 0,
+            "rainfall_monthly": 5,
+            "forecast": [
+                "Very hot, 40°C",
+                "Hot, 39°C",
+                "Hot, 38°C",
+                "Clear, 39°C",
+                "Very hot, 41°C",
+                "Hot, 39°C",
+                "Hot, 38°C"
+            ],
+            "season": "Summer",
+            "advisory": "Extreme heat. Provide shade for livestock. Irrigate during night hours."
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Jaipur",
+            "temp_min": 15,
+            "temp_max": 38,
+            "humidity": 25,
+            "rainfall_today": 0,
+            "rainfall_weekly": 0,
+            "rainfall_monthly": 2,
+            "forecast": [
+                "Very hot, 38°C",
+                "Hot, 37°C",
+                "Hot and dry, 39°C",
+                "Clear, 38°C",
+                "Very hot, 40°C",
+                "Hot, 38°C",
+                "Hot, 37°C"
+            ],
+            "season": "Summer",
+            "advisory": "Severe dry conditions. Conserve water. Use mulching in fields."
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Chennai",
+            "temp_min": 22,
+            "temp_max": 36,
+            "humidity": 70,
+            "rainfall_today": 5,
+            "rainfall_weekly": 25,
+            "rainfall_monthly": 80,
+            "forecast": [
+                "Hot and humid, 36°C",
+                "Partly cloudy, 35°C",
+                "Thunderstorms, 33°C",
+                "Light rain, 32°C",
+                "Cloudy, 34°C",
+                "Humid, 35°C",
+                "Showers, 31°C"
+            ],
+            "season": "Summer",
+            "advisory": "High humidity with intermittent showers. Watch for fungal diseases."
+        },
+        {
+            "state": "West Bengal",
+            "district": "Kolkata",
+            "temp_min": 20,
+            "temp_max": 34,
+            "humidity": 75,
+            "rainfall_today": 3,
+            "rainfall_weekly": 20,
+            "rainfall_monthly": 65,
+            "forecast": [
+                "Humid, 34°C",
+                "Thunderstorms, 32°C",
+                "Rain, 30°C",
+                "Cloudy, 31°C",
+                "Partly cloudy, 33°C",
+                "Humid, 34°C",
+                "Rain, 30°C"
+            ],
+            "season": "Summer",
+            "advisory": "Pre-monsoon showers beginning. Good time for nursery preparation."
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Indore",
+            "temp_min": 16,
+            "temp_max": 37,
+            "humidity": 35,
+            "rainfall_today": 0,
+            "rainfall_weekly": 2,
+            "rainfall_monthly": 8,
+            "forecast": [
+                "Hot, 37°C",
+                "Clear, 36°C",
+                "Hot, 38°C",
+                "Partly cloudy, 35°C",
+                "Clear, 37°C",
+                "Hot, 38°C",
+                "Clear, 36°C"
+            ],
+            "season": "Summer",
+            "advisory": "Hot weather. Harvest Rabi crops. Apply post-harvest soil treatment."
+        },
+        {
+            "state": "Bihar",
+            "district": "Patna",
+            "temp_min": 16,
+            "temp_max": 34,
+            "humidity": 55,
+            "rainfall_today": 0,
+            "rainfall_weekly": 8,
+            "rainfall_monthly": 25,
+            "forecast": [
+                "Warm, 34°C",
+                "Haze, 33°C",
+                "Hot, 35°C",
+                "Partly cloudy, 33°C",
+                "Clear, 34°C",
+                "Warm, 32°C",
+                "Thunderstorm, 30°C"
+            ],
+            "season": "Summer",
+            "advisory": "Wheat harvest season. Store grains at proper moisture levels."
+        }
+    ],
+    "source": "Weather Data (Simulated)",
+    "last_updated": "2026-03-07"
+}

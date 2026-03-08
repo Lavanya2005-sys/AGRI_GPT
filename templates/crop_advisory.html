@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Advisory - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a><a href="/crop-advisory" class="active" data-i18n="crop_advisory">Crop Advisory</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/soil" data-i18n="soil">Soil Health</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలு஗ు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>🌱 <span data-i18n="crop_advisory">Crop Advisory</span></h1>
+                <p data-i18n="crop_advisory_subtitle">Expert guidance from ICAR on crop management, pest control, and best practices</p>
+            </div>
+            <div class="filters-bar">
+                <div class="filter-group">
+                    <label data-i18n="select_crop">Select Crop</label>
+                    <select id="cropSelect" onchange="loadCropInfo()">
+                        <option value="" data-i18n="choose_crop">Choose a crop...</option>
+                    </select>
+                </div>
+                <a class="btn btn-secondary" id="askAiCropBtn" style="display:none;" onclick="">🤖 <span data-i18n="ask_ai">Ask AI about this crop</span></a>
+            </div>
+            <div class="tabs" id="cropTabs" style="display:none;">
+                <button class="tab active" data-tab="overview" onclick="switchTab(this,'overview')">📋 <span data-i18n="overview">Overview</span></button>
+                <button class="tab" data-tab="practices" onclick="switchTab(this,'practices')">✅ <span data-i18n="best_practices">Best Practices</span></button>
+                <button class="tab" data-tab="fertilizers" onclick="switchTab(this,'fertilizers')">🧪 <span data-i18n="fertilizers">Fertilizers</span></button>
+                <button class="tab" data-tab="pests" onclick="switchTab(this,'pests')">🐛 <span data-i18n="pest_control">Pest Control</span></button>
+            </div>
+            <div id="cropContent" style="display:none;">
+                <div class="tab-content active" id="tab-overview"></div>
+                <div class="tab-content" id="tab-practices"></div>
+                <div class="tab-content" id="tab-fertilizers"></div>
+                <div class="tab-content" id="tab-pests"></div>
+            </div>
+            <div id="allCropsGrid" class="cards-grid"></div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_crop">© 2026 AgriGPT. Crop data from ICAR.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+    <script src="/static/js/crop_advisory.js?v=10"></script>
+</body>
+
+</html>

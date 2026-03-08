@@ -1,0 +1,347 @@
+{
+    "pests": [
+        {
+            "id": 1,
+            "name": "Brown Plant Hopper",
+            "name_hi": "भूरा फुदका",
+            "name_te": "గోధుమ రంగు దోమ",
+            "crops": [
+                "Rice"
+            ],
+            "symptoms": [
+                "Hopper burn causing browning",
+                "Circular yellowing patches",
+                "Honeydew secretion on plants"
+            ],
+            "prevention": [
+                "Avoid excess nitrogen",
+                "Alternate wetting and drying",
+                "Use resistant varieties like Samba Mahsuri"
+            ],
+            "treatment": [
+                "Spray Imidacloprid 17.8 SL @0.5ml/l",
+                "Thiamethoxam 25 WG @0.2g/l",
+                "Drain water before spraying"
+            ],
+            "severity": "High"
+        },
+        {
+            "id": 2,
+            "name": "Stem Borer",
+            "name_hi": "तना छेदक",
+            "name_te": "కాండం తొలుచు పురుగు",
+            "crops": [
+                "Rice",
+                "Maize",
+                "Sugarcane"
+            ],
+            "symptoms": [
+                "Dead hearts in vegetative stage",
+                "White ears in reproductive stage",
+                "Bore holes in stems"
+            ],
+            "prevention": [
+                "Remove stubbles after harvest",
+                "Light traps @1/ha",
+                "Release Trichogramma egg parasitoids"
+            ],
+            "treatment": [
+                "Cartap Hydrochloride 4G @25kg/ha",
+                "Carbofuran 3G @25kg/ha in rice whorl",
+                "Chlorantraniliprole 18.5SC @0.3ml/l"
+            ],
+            "severity": "High"
+        },
+        {
+            "id": 3,
+            "name": "Fall Army Worm",
+            "name_hi": "सैनिक कीट",
+            "name_te": "సైనిక పురుగు",
+            "crops": [
+                "Maize",
+                "Sorghum",
+                "Rice"
+            ],
+            "symptoms": [
+                "Window pane damage on leaves",
+                "Whorl damage with frass",
+                "Irregular holes in leaves"
+            ],
+            "prevention": [
+                "Early sowing",
+                "Intercropping with pulses",
+                "Pheromone traps @5/acre"
+            ],
+            "treatment": [
+                "Spinetoram 11.7SC @0.5ml/l",
+                "Emamectin Benzoate 5SG @0.4g/l",
+                "Apply poison bait (rice bran+jaggery+thiodicarb)"
+            ],
+            "severity": "Very High"
+        },
+        {
+            "id": 4,
+            "name": "Fruit Borer (Helicoverpa)",
+            "name_hi": "फल छेदक",
+            "name_te": "కాయ తొలుచు పురుగు",
+            "crops": [
+                "Tomato",
+                "Chickpea",
+                "Pigeon Pea",
+                "Cotton",
+                "Chilli"
+            ],
+            "symptoms": [
+                "Bore holes in fruits/pods",
+                "Larval frass visible",
+                "Damaged fruits with excreta"
+            ],
+            "prevention": [
+                "Pheromone traps @5/acre",
+                "Bird perches @20/acre",
+                "HNPV spray @250 LE/ha",
+                "Neem seed kernel extract 5%"
+            ],
+            "treatment": [
+                "Emamectin Benzoate 5SG @0.4g/l",
+                "Chlorantraniliprole 18.5SC @0.3ml/l",
+                "Spinosad 45SC @0.3ml/l"
+            ],
+            "severity": "Very High"
+        },
+        {
+            "id": 5,
+            "name": "Whitefly",
+            "name_hi": "सफेद मक्खी",
+            "name_te": "తెల్ల దోమ",
+            "crops": [
+                "Cotton",
+                "Tomato",
+                "Chilli",
+                "Brinjal",
+                "Capsicum"
+            ],
+            "symptoms": [
+                "Yellowing of leaves",
+                "Sticky honeydew on leaves",
+                "Black sooty mold growth",
+                "Virus transmission"
+            ],
+            "prevention": [
+                "Yellow sticky traps",
+                "Avoid excess nitrogen",
+                "Use reflective mulch",
+                "Grow border crops"
+            ],
+            "treatment": [
+                "Diafenthiuron 50WP @1g/l",
+                "Spiromesifen 22.9SC @0.7ml/l",
+                "Neem oil 3%"
+            ],
+            "severity": "High"
+        },
+        {
+            "id": 6,
+            "name": "Aphid",
+            "name_hi": "माहू",
+            "name_te": "పేను",
+            "crops": [
+                "Wheat",
+                "Mustard",
+                "Potato",
+                "Vegetables",
+                "Cotton"
+            ],
+            "symptoms": [
+                "Curling of leaves",
+                "Honeydew secretion",
+                "Sooty mold on leaves",
+                "Stunted growth"
+            ],
+            "prevention": [
+                "Natural enemies (Lady beetles, lacewings)",
+                "Avoid late sowing",
+                "Moderate nitrogen"
+            ],
+            "treatment": [
+                "Dimethoate 30EC @1.7ml/l",
+                "Thiamethoxam 25WG @0.2g/l",
+                "Neem oil 2%"
+            ],
+            "severity": "Medium"
+        },
+        {
+            "id": 7,
+            "name": "Thrips",
+            "name_hi": "थ्रिप्स",
+            "name_te": "తామర పురుగు",
+            "crops": [
+                "Onion",
+                "Chilli",
+                "Groundnut",
+                "Cotton"
+            ],
+            "symptoms": [
+                "Silvery white patches on leaves",
+                "Leaf curling",
+                "Brown tips",
+                "Scarring on fruits"
+            ],
+            "prevention": [
+                "Blue/yellow sticky traps",
+                "Reflective mulch",
+                "Overhead irrigation"
+            ],
+            "treatment": [
+                "Fipronil 5SC @1.5ml/l",
+                "Spinetoram 11.7SC @0.5ml/l",
+                "Carbosulfan 25EC @2ml/l"
+            ],
+            "severity": "High"
+        },
+        {
+            "id": 8,
+            "name": "Late Blight",
+            "name_hi": "पछेती अंगमारी",
+            "name_te": "ఆలస్య ఆకు మచ్చ",
+            "crops": [
+                "Potato",
+                "Tomato"
+            ],
+            "type": "disease",
+            "symptoms": [
+                "Water-soaked lesions on leaves",
+                "White cottony growth on underside",
+                "Rapid browning and death of leaves",
+                "Tuber rot"
+            ],
+            "prevention": [
+                "Use resistant varieties",
+                "Spray prophylactically in cloudy weather",
+                "Avoid waterlogging",
+                "Seed treatment"
+            ],
+            "treatment": [
+                "Mancozeb 75WP @2.5g/l",
+                "Cymoxanil+Mancozeb @3g/l",
+                "Metalaxyl+Mancozeb @2.5g/l"
+            ],
+            "severity": "Very High"
+        },
+        {
+            "id": 9,
+            "name": "Blast (Rice)",
+            "name_hi": "ब्लास्ट",
+            "name_te": "బ్లాస్ట్",
+            "crops": [
+                "Rice"
+            ],
+            "type": "disease",
+            "symptoms": [
+                "Diamond/spindle shaped lesions on leaves",
+                "Neck blast causing panicle breakage",
+                "Node blast",
+                "Grey center with brown margin"
+            ],
+            "prevention": [
+                "Avoid excess nitrogen",
+                "Resistant varieties (Tetep, CO-39)",
+                "Seed treatment with Thiram"
+            ],
+            "treatment": [
+                "Tricyclazole 75WP @0.6g/l",
+                "Isoprothiolane 40EC @1.5ml/l",
+                "Kasugamycin 3SL @2ml/l"
+            ],
+            "severity": "Very High"
+        },
+        {
+            "id": 10,
+            "name": "Rust (Wheat)",
+            "name_hi": "गेरुई",
+            "name_te": "తుప్పు",
+            "crops": [
+                "Wheat"
+            ],
+            "type": "disease",
+            "symptoms": [
+                "Yellow/orange/black pustules on leaves",
+                "Reduced photosynthesis",
+                "Premature drying"
+            ],
+            "prevention": [
+                "Grow resistant varieties",
+                "Timely sowing",
+                "Avoid late irrigation"
+            ],
+            "treatment": [
+                "Propiconazole 25EC @1ml/l",
+                "Tebuconazole 25.9EC @1ml/l",
+                "Two sprays at 15 days interval"
+            ],
+            "severity": "High"
+        },
+        {
+            "id": 11,
+            "name": "Bacterial Wilt",
+            "name_hi": "जीवाणु उखटा",
+            "name_te": "బాక్టీరియా వాడు",
+            "crops": [
+                "Tomato",
+                "Brinjal",
+                "Chilli",
+                "Potato",
+                "Banana"
+            ],
+            "type": "disease",
+            "symptoms": [
+                "Sudden wilting without yellowing",
+                "Brown discoloration in stem (vascular)",
+                "Bacterial ooze in water test"
+            ],
+            "prevention": [
+                "Resistant varieties",
+                "Crop rotation 3-4 years",
+                "Soil solarization",
+                "Trichoderma soil application"
+            ],
+            "treatment": [
+                "No chemical cure",
+                "Remove and destroy infected plants",
+                "Apply Streptomycin+copper in surrounding area",
+                "Biocontrol with Pseudomonas fluorescens"
+            ],
+            "severity": "Very High"
+        },
+        {
+            "id": 12,
+            "name": "Powdery Mildew",
+            "name_hi": "चूर्णी फफूंदी",
+            "name_te": "బూడిద తెగులు",
+            "crops": [
+                "Mango",
+                "Pea",
+                "Capsicum",
+                "Chilli",
+                "Cucurbits"
+            ],
+            "type": "disease",
+            "symptoms": [
+                "White powdery coating on leaves",
+                "Leaf curling and drying",
+                "Flower/fruit drop in mango"
+            ],
+            "prevention": [
+                "Good air circulation",
+                "Avoid overcrowding",
+                "Resistant varieties"
+            ],
+            "treatment": [
+                "Sulphur 80WP @3g/l",
+                "Hexaconazole 5EC @1ml/l",
+                "Karathane 48EC @0.5ml/l"
+            ],
+            "severity": "Medium to High"
+        }
+    ]
+}

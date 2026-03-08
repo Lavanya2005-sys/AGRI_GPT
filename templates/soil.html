@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soil Health - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/soil" class="active" data-i18n="soil">Soil Health</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>🏔️ <span data-i18n="soil">Soil Health</span></h1>
+                <p data-i18n="soil_subtitle">Soil type analysis, crop suitability, and fertilizer recommendations</p>
+            </div>
+            <div class="filters-bar">
+                <div class="filter-group">
+                    <label data-i18n="select_soil">Select Soil Type</label>
+                    <select id="soilSelect" onchange="loadSoilInfo()">
+                        <option value="" data-i18n="choose_soil">Choose soil type...</option>
+                    </select>
+                </div>
+                <a href="/chat?q=soil+health+information" class="btn btn-secondary">🤖 <span data-i18n="ask_ai">Ask AI about Soil</span></a>
+            </div>
+            <div id="soilContent" style="display:none;">
+                <div id="soilDetails"></div>
+            </div>
+            <div id="allSoilsGrid" class="cards-grid"></div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_soil">© 2026 AgriGPT. Soil data from ICAR.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+    <script src="/static/js/soil.js?v=10"></script>
+</body>
+
+</html>

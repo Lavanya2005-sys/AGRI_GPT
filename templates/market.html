@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Prices - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" class="active" data-i18n="market">Market Prices</a>
+                <a href="/weather" data-i18n="weather">Weather</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/soil" data-i18n="soil">Soil Health</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>📊 <span data-i18n="market_prices">Market Prices</span></h1>
+                <p data-i18n="market_subtitle">Real-time mandi prices from Agmarknet for major agricultural markets across India</p>
+            </div>
+            <div class="filters-bar" id="locationControls">
+                <div class="filter-group" id="locationFilterGroup">
+                    <label data-i18n="your_location">📍 Your Location</label>
+                    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                        <button onclick="handleUseMyLocation()" class="btn btn-primary">📍 <span data-i18n="use_my_location">Use My Location</span></button>
+                        <button onclick="showCityInput()" class="btn btn-secondary">🏙️ <span data-i18n="enter_city">Enter City</span></button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label data-i18n="crop">Crop</label>
+                    <input type="text" id="cropFilter" data-i18n-placeholder="search_crop" placeholder="Search crop..." oninput="filterPrices()">
+                </div>
+                <a href="/chat?q=market+price+insights" class="btn btn-secondary">🤖 <span data-i18n="ask_ai">Ask AI</span></a>
+            </div>
+            <div id="marketFilters" style="display:none;margin-top:15px;padding:15px;background:#f5f5f5;border-radius:8px;">
+                <div style="display:flex;gap:15px;flex-wrap:wrap;align-items:end;">
+                    <div class="filter-group">
+                        <label data-i18n="select_state">State</label>
+                        <select id="stateFilter" onchange="filterPrices()">
+                            <option value="" data-i18n="all_states">All States</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label data-i18n="market">Market</label>
+                        <select id="marketFilter" onchange="filterPrices()">
+                            <option value="" data-i18n="all_markets">All Markets</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="filterPrices()">🔍 <span data-i18n="search">Search</span></button>
+                </div>
+            </div>
+            <div id="priceTableContainer">
+                <table class="data-table" id="priceTable">
+                    <thead>
+                        <tr>
+                            <th data-i18n="crop">Crop</th>
+                            <th data-i18n="market">Market</th>
+                            <th data-i18n="state">State</th>
+                            <th data-i18n="min_price">Min Price (₹/qtl)</th>
+                            <th data-i18n="max_price">Max Price (₹/qtl)</th>
+                            <th data-i18n="modal_price">Modal Price (₹/qtl)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="priceBody"></tbody>
+                </table>
+            </div>
+            <div class="chart-container" style="margin-top:24px;">
+                <h3 data-i18n="price_comparison">📈 Price Comparison Chart</h3>
+                <canvas id="priceChart" height="300"></canvas>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_market">© 2026 AgriGPT. Data from Agmarknet & ICAR.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+    <script src="/static/js/market.js?v=10"></script>
+</body>
+
+</html>

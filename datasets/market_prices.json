@@ -1,0 +1,667 @@
+{
+    "markets": [
+        {
+            "state": "Andhra Pradesh",
+            "district": "Guntur",
+            "market": "Guntur",
+            "crops": {
+                "Chilli": {
+                    "min": 8000,
+                    "max": 22000,
+                    "modal": 15000
+                },
+                "Cotton": {
+                    "min": 5500,
+                    "max": 7200,
+                    "modal": 6400
+                },
+                "Rice": {
+                    "min": 1800,
+                    "max": 2400,
+                    "modal": 2100
+                }
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Krishna",
+            "market": "Vijayawada",
+            "crops": {
+                "Rice": {
+                    "min": 1900,
+                    "max": 2500,
+                    "modal": 2200
+                },
+                "Banana": {
+                    "min": 800,
+                    "max": 1500,
+                    "modal": 1100
+                },
+                "Mango": {
+                    "min": 2000,
+                    "max": 5000,
+                    "modal": 3500
+                }
+            }
+        },
+        {
+            "state": "Telangana",
+            "district": "Hyderabad",
+            "market": "Hyderabad",
+            "crops": {
+                "Tomato": {
+                    "min": 1200,
+                    "max": 2800,
+                    "modal": 1800
+                },
+                "Onion": {
+                    "min": 1000,
+                    "max": 2200,
+                    "modal": 1500
+                },
+                "Chilli": {
+                    "min": 9000,
+                    "max": 20000,
+                    "modal": 14000
+                }
+            }
+        },
+        {
+            "state": "Telangana",
+            "district": "Warangal",
+            "market": "Warangal",
+            "crops": {
+                "Cotton": {
+                    "min": 5600,
+                    "max": 7000,
+                    "modal": 6200
+                },
+                "Rice": {
+                    "min": 1800,
+                    "max": 2300,
+                    "modal": 2050
+                },
+                "Turmeric": {
+                    "min": 6000,
+                    "max": 12000,
+                    "modal": 8500
+                }
+            }
+        },
+        {
+            "state": "Telangana",
+            "district": "Nizamabad",
+            "market": "Nizamabad",
+            "crops": {
+                "Turmeric": {
+                    "min": 6500,
+                    "max": 13000,
+                    "modal": 9000
+                },
+                "Rice": {
+                    "min": 1900,
+                    "max": 2400,
+                    "modal": 2150
+                },
+                "Soybean": {
+                    "min": 3800,
+                    "max": 5200,
+                    "modal": 4500
+                }
+            }
+        },
+        {
+            "state": "Karnataka",
+            "district": "Bangalore",
+            "market": "Bangalore",
+            "crops": {
+                "Tomato": {
+                    "min": 800,
+                    "max": 2500,
+                    "modal": 1600
+                },
+                "Potato": {
+                    "min": 1200,
+                    "max": 2000,
+                    "modal": 1600
+                },
+                "Onion": {
+                    "min": 900,
+                    "max": 2000,
+                    "modal": 1400
+                }
+            }
+        },
+        {
+            "state": "Karnataka",
+            "district": "Hubli",
+            "market": "Hubli",
+            "crops": {
+                "Cotton": {
+                    "min": 5400,
+                    "max": 6800,
+                    "modal": 6100
+                },
+                "Groundnut": {
+                    "min": 4500,
+                    "max": 6500,
+                    "modal": 5500
+                },
+                "Chilli": {
+                    "min": 8000,
+                    "max": 18000,
+                    "modal": 13000
+                }
+            }
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nashik",
+            "market": "Nashik",
+            "crops": {
+                "Onion": {
+                    "min": 800,
+                    "max": 3000,
+                    "modal": 1800
+                },
+                "Tomato": {
+                    "min": 1000,
+                    "max": 2500,
+                    "modal": 1700
+                },
+                "Grapes": {
+                    "min": 3000,
+                    "max": 8000,
+                    "modal": 5500
+                }
+            }
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Pune",
+            "market": "Pune",
+            "crops": {
+                "Tomato": {
+                    "min": 1000,
+                    "max": 2800,
+                    "modal": 1900
+                },
+                "Onion": {
+                    "min": 900,
+                    "max": 2500,
+                    "modal": 1600
+                },
+                "Potato": {
+                    "min": 1100,
+                    "max": 1800,
+                    "modal": 1500
+                }
+            }
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nagpur",
+            "market": "Nagpur",
+            "crops": {
+                "Soybean": {
+                    "min": 3500,
+                    "max": 5000,
+                    "modal": 4200
+                },
+                "Cotton": {
+                    "min": 5500,
+                    "max": 7100,
+                    "modal": 6300
+                },
+                "Orange": {
+                    "min": 2000,
+                    "max": 5000,
+                    "modal": 3500
+                }
+            }
+        },
+        {
+            "state": "Gujarat",
+            "district": "Ahmedabad",
+            "market": "Ahmedabad",
+            "crops": {
+                "Cotton": {
+                    "min": 5600,
+                    "max": 7200,
+                    "modal": 6500
+                },
+                "Groundnut": {
+                    "min": 4200,
+                    "max": 6200,
+                    "modal": 5200
+                },
+                "Potato": {
+                    "min": 1000,
+                    "max": 1800,
+                    "modal": 1400
+                }
+            }
+        },
+        {
+            "state": "Gujarat",
+            "district": "Rajkot",
+            "market": "Rajkot",
+            "crops": {
+                "Cotton": {
+                    "min": 5500,
+                    "max": 7000,
+                    "modal": 6300
+                },
+                "Groundnut": {
+                    "min": 4300,
+                    "max": 6000,
+                    "modal": 5100
+                },
+                "Cumin": {
+                    "min": 15000,
+                    "max": 25000,
+                    "modal": 20000
+                }
+            }
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Lucknow",
+            "market": "Lucknow",
+            "crops": {
+                "Wheat": {
+                    "min": 1800,
+                    "max": 2400,
+                    "modal": 2100
+                },
+                "Rice": {
+                    "min": 1700,
+                    "max": 2200,
+                    "modal": 1950
+                },
+                "Potato": {
+                    "min": 800,
+                    "max": 1500,
+                    "modal": 1100
+                }
+            }
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Agra",
+            "market": "Agra",
+            "crops": {
+                "Wheat": {
+                    "min": 1900,
+                    "max": 2500,
+                    "modal": 2200
+                },
+                "Potato": {
+                    "min": 900,
+                    "max": 1600,
+                    "modal": 1200
+                },
+                "Mustard": {
+                    "min": 4500,
+                    "max": 6000,
+                    "modal": 5200
+                }
+            }
+        },
+        {
+            "state": "Punjab",
+            "district": "Ludhiana",
+            "market": "Ludhiana",
+            "crops": {
+                "Wheat": {
+                    "min": 2000,
+                    "max": 2600,
+                    "modal": 2300
+                },
+                "Rice": {
+                    "min": 1900,
+                    "max": 2500,
+                    "modal": 2200
+                },
+                "Maize": {
+                    "min": 1500,
+                    "max": 2000,
+                    "modal": 1750
+                }
+            }
+        },
+        {
+            "state": "Haryana",
+            "district": "Karnal",
+            "market": "Karnal",
+            "crops": {
+                "Wheat": {
+                    "min": 2000,
+                    "max": 2600,
+                    "modal": 2300
+                },
+                "Rice (Basmati)": {
+                    "min": 3000,
+                    "max": 5000,
+                    "modal": 4000
+                },
+                "Mustard": {
+                    "min": 4800,
+                    "max": 6200,
+                    "modal": 5500
+                }
+            }
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Jaipur",
+            "market": "Jaipur",
+            "crops": {
+                "Mustard": {
+                    "min": 4500,
+                    "max": 5800,
+                    "modal": 5100
+                },
+                "Wheat": {
+                    "min": 1900,
+                    "max": 2400,
+                    "modal": 2150
+                },
+                "Bajra": {
+                    "min": 1800,
+                    "max": 2400,
+                    "modal": 2100
+                }
+            }
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Indore",
+            "market": "Indore",
+            "crops": {
+                "Soybean": {
+                    "min": 3600,
+                    "max": 5200,
+                    "modal": 4400
+                },
+                "Wheat": {
+                    "min": 1900,
+                    "max": 2500,
+                    "modal": 2200
+                },
+                "Chickpea": {
+                    "min": 4200,
+                    "max": 5800,
+                    "modal": 5000
+                }
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Chennai",
+            "market": "Koyambedu",
+            "crops": {
+                "Tomato": {
+                    "min": 1000,
+                    "max": 3000,
+                    "modal": 2000
+                },
+                "Onion": {
+                    "min": 1200,
+                    "max": 2500,
+                    "modal": 1800
+                },
+                "Banana": {
+                    "min": 700,
+                    "max": 1400,
+                    "modal": 1000
+                }
+            }
+        },
+        {
+            "state": "West Bengal",
+            "district": "Kolkata",
+            "market": "Kolkata",
+            "crops": {
+                "Rice": {
+                    "min": 1800,
+                    "max": 2300,
+                    "modal": 2050
+                },
+                "Potato": {
+                    "min": 800,
+                    "max": 1500,
+                    "modal": 1100
+                },
+                "Onion": {
+                    "min": 1000,
+                    "max": 2200,
+                    "modal": 1500
+                }
+            }
+        },
+        {
+            "state": "Bihar",
+            "district": "Patna",
+            "market": "Patna",
+            "crops": {
+                "Wheat": {
+                    "min": 1800,
+                    "max": 2300,
+                    "modal": 2050
+                },
+                "Rice": {
+                    "min": 1700,
+                    "max": 2200,
+                    "modal": 1900
+                },
+                "Maize": {
+                    "min": 1400,
+                    "max": 1900,
+                    "modal": 1650
+                }
+            }
+        },
+        {
+            "state": "Kerala",
+            "district": "Ernakulam",
+            "market": "Kochi",
+            "crops": {
+                "Rubber": {
+                    "min": 14000,
+                    "max": 18000,
+                    "modal": 16000
+                },
+                "Coconut": {
+                    "min": 2500,
+                    "max": 3500,
+                    "modal": 3000
+                },
+                "Pepper": {
+                    "min": 45000,
+                    "max": 65000,
+                    "modal": 55000
+                }
+            }
+        },
+        {
+            "state": "Odisha",
+            "district": "Khurda",
+            "market": "Bhubaneswar",
+            "crops": {
+                "Rice": {
+                    "min": 1700,
+                    "max": 2200,
+                    "modal": 1950
+                },
+                "Groundnut": {
+                    "min": 4200,
+                    "max": 5800,
+                    "modal": 5000
+                },
+                "Mustard": {
+                    "min": 4400,
+                    "max": 5900,
+                    "modal": 5150
+                }
+            }
+        },
+        {
+            "state": "Assam",
+            "district": "Kamrup",
+            "market": "Guwahati",
+            "crops": {
+                "Rice": {
+                    "min": 1800,
+                    "max": 2400,
+                    "modal": 2100
+                },
+                "Tea": {
+                    "min": 200,
+                    "max": 400,
+                    "modal": 300
+                },
+                "Jute": {
+                    "min": 3500,
+                    "max": 4800,
+                    "modal": 4150
+                }
+            }
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Raipur",
+            "market": "Raipur",
+            "crops": {
+                "Rice": {
+                    "min": 1750,
+                    "max": 2300,
+                    "modal": 2025
+                },
+                "Chickpea": {
+                    "min": 4300,
+                    "max": 5900,
+                    "modal": 5100
+                },
+                "Groundnut": {
+                    "min": 4100,
+                    "max": 5700,
+                    "modal": 4900
+                }
+            }
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Ranchi",
+            "market": "Ranchi",
+            "crops": {
+                "Rice": {
+                    "min": 1700,
+                    "max": 2250,
+                    "modal": 1975
+                },
+                "Maize": {
+                    "min": 1450,
+                    "max": 1950,
+                    "modal": 1700
+                },
+                "Potato": {
+                    "min": 850,
+                    "max": 1550,
+                    "modal": 1200
+                }
+            }
+        },
+        {
+            "state": "Himachal Pradesh",
+            "district": "Shimla",
+            "market": "Shimla",
+            "crops": {
+                "Apple": {
+                    "min": 5000,
+                    "max": 12000,
+                    "modal": 8500
+                },
+                "Potato": {
+                    "min": 1000,
+                    "max": 1800,
+                    "modal": 1400
+                },
+                "Peas": {
+                    "min": 2000,
+                    "max": 4000,
+                    "modal": 3000
+                }
+            }
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Dehradun",
+            "market": "Dehradun",
+            "crops": {
+                "Rice": {
+                    "min": 1850,
+                    "max": 2450,
+                    "modal": 2150
+                },
+                "Wheat": {
+                    "min": 1950,
+                    "max": 2550,
+                    "modal": 2250
+                },
+                "Potato": {
+                    "min": 900,
+                    "max": 1600,
+                    "modal": 1250
+                }
+            }
+        },
+        {
+            "state": "Goa",
+            "district": "North Goa",
+            "market": "Panaji",
+            "crops": {
+                "Coconut": {
+                    "min": 2200,
+                    "max": 3200,
+                    "modal": 2700
+                },
+                "Rice": {
+                    "min": 1900,
+                    "max": 2500,
+                    "modal": 2200
+                },
+                "Cashew": {
+                    "min": 8000,
+                    "max": 12000,
+                    "modal": 10000
+                }
+            }
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Srinagar",
+            "market": "Srinagar",
+            "crops": {
+                "Apple": {
+                    "min": 6000,
+                    "max": 15000,
+                    "modal": 10500
+                },
+                "Walnut": {
+                    "min": 8000,
+                    "max": 15000,
+                    "modal": 11500
+                },
+                "Saffron": {
+                    "min": 200000,
+                    "max": 350000,
+                    "modal": 275000
+                }
+            }
+        }
+    ],
+    "price_unit": "₹ per Quintal",
+    "source": "Agmarknet (Simulated Data)",
+    "last_updated": "2026-03-07"
+}

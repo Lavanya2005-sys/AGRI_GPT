@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Rainfall - AgriGPT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">🌾</div>AgriGPT
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="/" data-i18n="home">Home</a><a href="/chat" data-i18n="chat">AI Assistant</a><a href="/market" data-i18n="market">Market Prices</a>
+                <a href="/weather" class="active" data-i18n="weather">Weather</a><a href="/schemes" data-i18n="schemes">Schemes</a><a href="/soil" data-i18n="soil">Soil Health</a>
+            </nav>
+            <div class="header-controls">
+                <select class="lang-selector" id="langSelector" onchange="changeLanguage(this.value)">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                </select>
+                <button class="btn-icon" onclick="toggleDarkMode()">🌙</button>
+                <button class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>🌤️ <span data-i18n="weather_rainfall">Weather & Rainfall</span></h1>
+                <p data-i18n="weather_subtitle">Agricultural weather data and forecasts for major farming regions</p>
+            </div>
+            <div class="filters-bar" id="locationControls">
+                <div class="filter-group" id="locationFilterGroup">
+                    <label data-i18n="location">Location</label>
+                    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                        <button onclick="handleUseMyLocation()" class="btn btn-primary">📍 <span data-i18n="use_my_location">Use My Location</span></button>
+                        <button onclick="showCityInput()" class="btn btn-secondary">🏙️ <span data-i18n="enter_city">Enter City</span></button>
+                    </div>
+                </div>
+                <a href="/chat?q=weather+advisory+for+farming" class="btn btn-secondary">🤖 <span data-i18n="ask_ai">Ask AI for Advisory</span></a>
+            </div>
+            <div class="weather-grid" id="weatherCards"></div>
+            <div class="chart-container">
+                <h3>🌧️ <span data-i18n="weather">7-Day Forecast</span></h3>
+                <canvas id="forecastChart" height="250"></canvas>
+            </div>
+            <div class="info-card" id="advisoryCard" style="margin-top:20px;">
+                <h3>🌾 <span data-i18n="agricultural_advisory">Agricultural Advisory</span></h3>
+                <p id="advisoryText" data-i18n="select_location">Select a location to see the advisory.</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_weather">© 2026 AgriGPT. Weather data for agricultural guidance.</p>
+        </div>
+    </footer>
+    <script src="/static/js/main.js?v=10"></script>
+    <script src="/static/js/weather.js?v=10"></script>
+</body>
+
+</html>

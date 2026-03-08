@@ -1,0 +1,332 @@
+{
+    "soil_types": [
+        {
+            "id": 1,
+            "name": "Alluvial Soil",
+            "name_hi": "जलोढ़ मिट्टी",
+            "name_te": "ఒండ్రు నేల",
+            "description": "Most widespread and fertile soil in India, deposited by rivers. Rich in potash but poor in phosphorus.",
+            "color": "Light grey to ash grey",
+            "regions": [
+                "Indo-Gangetic Plains",
+                "Brahmaputra Valley",
+                "Coastal plains",
+                "River deltas"
+            ],
+            "states": [
+                "UP",
+                "Bihar",
+                "West Bengal",
+                "Punjab",
+                "Haryana",
+                "Assam"
+            ],
+            "ph_range": "6.5-8.0",
+            "nutrients": {
+                "nitrogen": "Medium",
+                "phosphorus": "Low to Medium",
+                "potassium": "High",
+                "organic_matter": "Medium"
+            },
+            "suitable_crops": [
+                "Rice",
+                "Wheat",
+                "Sugarcane",
+                "Maize",
+                "Potato",
+                "Vegetables"
+            ],
+            "fertilizer_recommendations": [
+                "Apply phosphatic fertilizers (DAP/SSP) as basal",
+                "Split nitrogen application for better uptake",
+                "Add organic manure to improve soil structure",
+                "Zinc sulphate 25 kg/ha for zinc-deficient areas"
+            ],
+            "management": [
+                "Proper drainage to avoid waterlogging",
+                "Crop rotation with legumes",
+                "Green manuring with dhaincha/sunhemp"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Black Soil",
+            "name_hi": "काली मिट्टी",
+            "name_te": "నల్ల నేల",
+            "description": "Also called Regur or Black Cotton Soil. Self-ploughing nature. Excellent moisture retention capacity. Rich in calcium, potassium, and magnesium.",
+            "color": "Deep black to dark grey",
+            "regions": [
+                "Deccan Plateau",
+                "Malwa Plateau",
+                "Kathiawar Peninsula"
+            ],
+            "states": [
+                "Maharashtra",
+                "MP",
+                "Gujarat",
+                "Karnataka",
+                "AP",
+                "Telangana",
+                "Tamil Nadu"
+            ],
+            "ph_range": "7.2-8.5",
+            "nutrients": {
+                "nitrogen": "Low",
+                "phosphorus": "Low to Medium",
+                "potassium": "High",
+                "organic_matter": "Low to Medium",
+                "calcium": "High",
+                "magnesium": "High"
+            },
+            "suitable_crops": [
+                "Cotton",
+                "Soybean",
+                "Sorghum",
+                "Wheat",
+                "Chickpea",
+                "Sunflower",
+                "Pigeon Pea"
+            ],
+            "fertilizer_recommendations": [
+                "Apply nitrogen-rich fertilizers (urea) in splits",
+                "Add phosphatic fertilizers as basal dose",
+                "Gypsum application for improving soil structure",
+                "Organic matter addition through FYM/compost"
+            ],
+            "management": [
+                "Deep summer ploughing",
+                "Avoid excess irrigation (prone to waterlogging)",
+                "Broad bed and furrow system for drainage"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Red Soil",
+            "name_hi": "लाल मिट्टी",
+            "name_te": "ఎర్ర నేల",
+            "description": "Formed due to weathering of igneous and metamorphic rocks. Red color due to iron oxide. Generally poor in nitrogen, phosphorus, and organic matter.",
+            "color": "Red to reddish brown",
+            "regions": [
+                "Eastern and Southern parts of Deccan Plateau",
+                "Eastern Ghats"
+            ],
+            "states": [
+                "Tamil Nadu",
+                "Karnataka",
+                "AP",
+                "Telangana",
+                "Odisha",
+                "Jharkhand",
+                "Chhattisgarh"
+            ],
+            "ph_range": "5.5-7.0",
+            "nutrients": {
+                "nitrogen": "Low",
+                "phosphorus": "Low",
+                "potassium": "Medium",
+                "organic_matter": "Low",
+                "iron": "High"
+            },
+            "suitable_crops": [
+                "Groundnut",
+                "Millets",
+                "Tobacco",
+                "Potato",
+                "Fruits (Mango, Citrus)",
+                "Pulses"
+            ],
+            "fertilizer_recommendations": [
+                "Heavy application of nitrogen and phosphorus",
+                "Apply lime to correct acidity in acidic red soils",
+                "Use organic manure liberally",
+                "Micronutrient application (Boron, Zinc, Molybdenum)"
+            ],
+            "management": [
+                "Soil conservation measures on slopes",
+                "Green manuring and cover crops",
+                "Drip irrigation for water conservation"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Laterite Soil",
+            "name_hi": "लैटेराइट मिट्टी",
+            "name_te": "లాటరైట్ నేల",
+            "description": "Formed by leaching in heavy rainfall areas. Rich in iron and aluminum but poor in nitrogen, phosphorus, potassium, calcium, and organic matter.",
+            "color": "Brick red to reddish yellow",
+            "regions": [
+                "Western Ghats",
+                "Eastern Ghats plateau",
+                "Meghalaya Plateau"
+            ],
+            "states": [
+                "Kerala",
+                "Karnataka",
+                "Tamil Nadu",
+                "Maharashtra",
+                "Odisha",
+                "Assam",
+                "Meghalaya"
+            ],
+            "ph_range": "5.0-6.5 (Acidic)",
+            "nutrients": {
+                "nitrogen": "Low",
+                "phosphorus": "Low",
+                "potassium": "Low",
+                "organic_matter": "Low",
+                "iron": "Very High",
+                "aluminum": "High"
+            },
+            "suitable_crops": [
+                "Tea",
+                "Coffee",
+                "Rubber",
+                "Coconut",
+                "Cashew",
+                "Tapioca",
+                "Rice (in low-lying areas)"
+            ],
+            "fertilizer_recommendations": [
+                "Heavy doses of all major nutrients (NPK)",
+                "Lime application to correct acidity (2-4 t/ha)",
+                "Regular organic matter addition",
+                "Apply magnesium sulphate where deficient"
+            ],
+            "management": [
+                "Terracing on hill slopes",
+                "Mulching for moisture retention",
+                "Growing cover crops to prevent erosion"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Sandy Soil",
+            "name_hi": "रेतीली मिट्टी",
+            "name_te": "ఇసుక నేల",
+            "description": "Large proportion of sand particles. Poor water and nutrient retention. Common in arid and semi-arid regions.",
+            "color": "Light brown to yellowish",
+            "regions": [
+                "Thar Desert",
+                "Coastal areas",
+                "Parts of Rajasthan and Gujarat"
+            ],
+            "states": [
+                "Rajasthan",
+                "Gujarat",
+                "Haryana (western)",
+                "Parts of UP"
+            ],
+            "ph_range": "6.0-8.0",
+            "nutrients": {
+                "nitrogen": "Very Low",
+                "phosphorus": "Low",
+                "potassium": "Low",
+                "organic_matter": "Very Low"
+            },
+            "suitable_crops": [
+                "Bajra",
+                "Jowar",
+                "Moth Bean",
+                "Guar",
+                "Mustard",
+                "Cumin",
+                "Date Palm"
+            ],
+            "fertilizer_recommendations": [
+                "Frequent split application of nitrogen",
+                "Slow-release fertilizers preferred",
+                "Heavy organic matter addition",
+                "Micronutrient application (Zinc, Iron, Manganese)"
+            ],
+            "management": [
+                "Drip irrigation essential",
+                "Windbreaks and shelter belts",
+                "Mulching to reduce evaporation",
+                "Sand dune stabilization"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Loamy Soil",
+            "name_hi": "दोमट मिट्टी",
+            "name_te": "గరుకు నేల",
+            "description": "Ideal agricultural soil with balanced mix of sand, silt, and clay. Good drainage, moisture retention, and nutrient availability.",
+            "color": "Dark brown to black",
+            "regions": [
+                "Parts of Indo-Gangetic Plains",
+                "River valleys",
+                "Well-managed agricultural lands"
+            ],
+            "states": [
+                "UP",
+                "Punjab",
+                "Haryana",
+                "Bihar",
+                "Parts of MP"
+            ],
+            "ph_range": "6.0-7.5",
+            "nutrients": {
+                "nitrogen": "Medium to High",
+                "phosphorus": "Medium",
+                "potassium": "Medium to High",
+                "organic_matter": "Medium to High"
+            },
+            "suitable_crops": [
+                "Most crops: Rice, Wheat, Vegetables, Fruits, Pulses, Oilseeds"
+            ],
+            "fertilizer_recommendations": [
+                "Balanced NPK application based on soil test",
+                "Maintain organic matter through FYM/compost",
+                "Follow soil test based fertilizer recommendations"
+            ],
+            "management": [
+                "Crop rotation",
+                "Green manuring",
+                "Maintain soil organic carbon",
+                "Avoid over-tillage"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Clay Soil",
+            "name_hi": "चिकनी मिट्टी",
+            "name_te": "బంక మట్టి",
+            "description": "Heavy soil with fine particles. High water and nutrient retention but poor drainage. Becomes sticky when wet and hard when dry.",
+            "color": "Dark grey to brown",
+            "regions": [
+                "River deltas",
+                "Low-lying areas",
+                "Parts of Deccan"
+            ],
+            "states": [
+                "West Bengal",
+                "Coastal AP",
+                "Tamil Nadu",
+                "Kerala"
+            ],
+            "ph_range": "6.5-8.0",
+            "nutrients": {
+                "nitrogen": "Medium",
+                "phosphorus": "Medium",
+                "potassium": "High",
+                "organic_matter": "Medium"
+            },
+            "suitable_crops": [
+                "Rice",
+                "Sugarcane",
+                "Jute",
+                "Grass crops"
+            ],
+            "fertilizer_recommendations": [
+                "Apply gypsum to improve soil structure",
+                "Phosphatic fertilizers in adequate quantity",
+                "Split nitrogen applications"
+            ],
+            "management": [
+                "Good drainage system essential",
+                "Add sand/organic matter to improve structure",
+                "Avoid working when too wet or too dry"
+            ]
+        }
+    ]
+}
